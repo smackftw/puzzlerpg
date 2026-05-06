@@ -2,7 +2,7 @@
 
 Last updated: May 6, 2026
 
-This Privacy Policy applies to the mobile game ** Familiar: Puzzle RPG** (package name: `com.puzzlerpg.match3rpg`).
+This Privacy Policy applies to the mobile game **Familiar: Puzzle RPG** (package name: `com.puzzlerpg.match3rpg`).
 
 ## Overview
 
