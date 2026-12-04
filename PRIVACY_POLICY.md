@@ -1,12 +1,12 @@
 # Privacy Policy
 
-Last updated: May 6, 2026
+Last updated: December 3, 2026
 
-This Privacy Policy applies to the mobile game **Familiar: Puzzle RPG** (package name: `com.puzzlerpg.match3rpg`).
+This Privacy Policy applies to the mobile game **Familiar: Puzzle RPG** (package name: `com.puzzlerpg.match3rpg`) published by Maksim Smirnov.
 
 ## Overview
 
- Familiar: Puzzle RPG is a client-based offline fantasy match-3 RPG. The game does not require account registration, does not provide a login system, does not show third-party advertising, and does not use third-party analytics SDKs.
+Familiar: Puzzle RPG is a client-based offline fantasy match-3 RPG. The game does not require account registration, does not provide a login system, does not show third-party advertising, and does not use third-party analytics SDKs.
 
 ## Information We Collect
 
@@ -23,7 +23,7 @@ This local gameplay data is stored on your device and is not sent to our own ser
 
 ## In-App Purchases
 
- Familiar: Puzzle RPG may offer optional in-app purchases through Google Play Billing, such as in-game currency packs.
+Familiar: Puzzle RPG may offer optional in-app purchases through Google Play Billing, such as in-game currency packs.
 
 Payments are processed by Google Play. We do not receive or store your payment card number, bank details, Google account password, or billing address.
 
@@ -37,7 +37,7 @@ The game may use internet access for Google Play Billing features, including loa
 
 ## Advertising and Analytics
 
-Puzzle RPG does not currently include third-party advertising SDKs and does not currently include third-party analytics SDKs.
+Familiar: Puzzle RPG does not currently include third-party advertising SDKs and does not currently include third-party analytics SDKs.
 
 If this changes in a future version, this Privacy Policy and the Google Play Data safety declarations will be updated before release.
 
@@ -55,11 +55,11 @@ Gameplay progress and settings are stored locally on your device for as long as 
 
 You can delete local game data by uninstalling the game or by clearing the app's storage/data in Android system settings.
 
-Because  Familiar: Puzzle RPG does not currently create developer-owned player accounts and does not currently operate a developer-owned backend, we do not maintain a server-side account database for players.
+Because Familiar: Puzzle RPG does not currently create developer-owned player accounts and does not currently operate a developer-owned backend, we do not maintain a server-side account database for players.
 
 ## Children's Privacy
 
- Familiar: Puzzle RPG is not specifically directed to children under 13. The game is intended for a general games audience, subject to the age rating and target audience settings shown on Google Play.
+Familiar: Puzzle RPG is not specifically directed to children under 13. The game is intended for a general games audience, subject to the age rating and target audience settings shown on Google Play.
 
 We do not knowingly collect personal information from children.
 
@@ -77,7 +77,11 @@ When this policy is updated, the "Last updated" date at the top of this page wil
 
 ## Contact
 
-For privacy questions or requests, please contact the developer through the project's GitHub issue tracker:
+For privacy questions or requests, please contact the developer by email:
+
+sma1ck@yahoo.com
+
+You can also use the project's GitHub issue tracker:
 
 https://github.com/smackftw/puzzlerpg/issues
 
